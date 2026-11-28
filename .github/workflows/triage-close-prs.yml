@@ -17,6 +17,8 @@ on:
 
 jobs:
   close:
+    # The cleanup script targets anomalyco/opencode, and a fork's token cannot write there.
+    if: github.repository == 'anomalyco/opencode'
     runs-on: ubuntu-latest
     timeout-minutes: 240
     permissions:
